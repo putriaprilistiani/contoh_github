@@ -1,0 +1,104 @@
+body {
+  background-color: #fffef0;
+
+  font-family: Arial, sans-serif;
+
+  color: #333333;
+
+  margin: 30px;
+
+  padding: 20px;
+}
+
+/* ================================= */
+/* JUDUL */
+/* ================================= */
+
+.judul {
+  color: #1590c0;
+
+  font-size: 32px;
+
+  font-weight: bold;
+
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+/* ================================= */
+/* SUB JUDUL */
+/* ================================= */
+
+h2 {
+  color: #2f19d2;
+
+  font-size: 22px;
+
+  margin-top: 25px;
+
+  margin-bottom: 10px;
+}
+
+/* ================================= */
+/* PARAGRAF */
+/* ================================= */
+
+p {
+  font-size: 16px;
+
+  line-height: 1.6;
+
+  margin-bottom: 15px;
+}
+
+/* ================================= */
+/* FOTO */
+/* ================================= */
+
+.foto {
+  width: 200px;
+
+  border: 3px solid #3519d2;
+
+  padding: 5px;
+
+  margin-bottom: 20px;
+}
+
+/* ================================= */
+/* LIST */
+/* ================================= */
+
+ul,
+ol {
+  margin-bottom: 20px;
+
+  padding-left: 30px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ================================= */
+/* LINK */
+/* ================================= */
+
+.link {
+  color: #1537c0;
+
+  font-weight: bold;
+
+  text-decoration: none;
+}
+
+/* ================================= */
+/* LINK SAAT MOUSE DIARAHKAN */
+/* ================================= */
+
+.link:hover {
+  color: #0d30a1;
+
+  text-decoration: underline;
+}
